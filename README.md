@@ -202,7 +202,7 @@ training, or increasing training data volume/epochs).
 ## Repository Structure
 
 ```
-customer-support-ai-<your_name>.zip
+customer-support-ai/
 ├── training.ipynb      # Full data prep, fine-tuning, and evaluation pipeline
 ├── app.py               # Gradio UI (Task 3)
 ├── requirements.txt      # Python dependencies
